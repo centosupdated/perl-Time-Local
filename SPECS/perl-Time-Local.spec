@@ -2,7 +2,7 @@
 Name:           perl-Time-Local
 Epoch:          1
 Version:        %{cpan_version}0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Efficiently compute time from local and GMT time
 License:        GPL+ or Artistic
 URL:            https://metacpan.org/release/Time-Local
@@ -56,6 +56,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1:1.280-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Jun 14 2018 Petr Pisar <ppisar@redhat.com> - 1:1.280-1
 - 1.28 bump
 
